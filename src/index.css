@@ -1,0 +1,49 @@
+@import "tailwindcss";
+@import url("https://fonts.googleapis.com/css2?family=Montserrat:wght@100;200;300;400;500;600;700;800;900&family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap");
+
+@layer components{
+    .bannerIcon{
+        @apply w-16 h-16 bg-black/25 text-gray-200 text-xl inline-flex items-center justify-center rounded-md hover:bg-black/40 hover:-translate-y-1 transition-all cursor-pointer duration-300;
+        box-shadow: 10px 10px 19px #1c1e22, -10px -10px 19px #262a2e;
+    }
+    .bannerIcon:hover{
+        color: #ff014f;
+    }
+    .resumeLi {
+        @apply w-full h-20 bg-black/25 text-xl text-gray-300 flex justify-center cursor-pointer hover:bg-black/40 duration-300 items-center border-[1px] rounded-none;
+    }
+    .bgOpacity {
+        @apply bg-black/40;
+    }
+    .contactInput{
+        @apply w-full h-12 rounded-lg border-b-[1px] border-b-gray-600 px-4 outline-none duration-300 resize-none;
+        background-color: #191b1e;
+        color: #c4cfde;
+    }
+    .contactInput:focus{
+        border-bottom-color: #ff014f;
+        border-bottom-color: transparent;
+    }
+    .contactTextArea{
+        @apply w-full rounded-lg border-b-[1px] border-b-gray-600 px-4 py-2 outline-none duration-300 resize-none;
+        background-color: #191b1e;
+        color: #c4cfde;
+    }
+    .contactTextArea:focus{
+        border-bottom-color: #ff014f;
+        border-bottom-color: transparent;
+    }
+}
+
+.active {
+    color: white;
+}
+.scrollbar-hide::-webkit-scrollbar{
+    display: none;
+}
+.nav-link:hover {
+    color: #ff014f;
+}
+.close-btn:hover {
+    color: #ff014f;
+}
